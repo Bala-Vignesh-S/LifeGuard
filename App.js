@@ -14,6 +14,7 @@ import ChatbotScreen from './src/screens/ChatbotScreen';
 import ContactsScreen from './src/screens/ContactsScreen';
 import SkinCheckScreen from './src/screens/SkinCheckScreen';
 import MedicalRecordsScreen from './src/screens/MedicalRecordsScreen';
+import GlobalFallDetector from './src/components/GlobalFallDetector';
 
 const Stack = createStackNavigator();
 
@@ -22,6 +23,7 @@ export default function App() {
     <SafeAreaProvider>
       <NavigationContainer>
         <StatusBar style="auto" />
+        <GlobalFallDetector />
         <Stack.Navigator initialRouteName="Login">
           <Stack.Screen
             name="Login"
